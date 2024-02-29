@@ -89,3 +89,20 @@ yarn install
 yarn build
 yarn build:css
 ```
+
+# Docker
+This project includes a `docker-compose.yml` file ready to use in order to run using Docker.
+
+The Docker configuration is designed to work from the project folder itself, so in order to run it you must first clone
+this repository and cd into it:
+```bash
+git clone https://github.com/Re-Volt-America/RVA
+cd RVA
+```
+
+Once inside, simply run docker compose and let it do its thing:
+```bash
+docker-compose up
+```
+
+When it finishes building and setting up, you should be able to access the site on `localhost:3000`.
