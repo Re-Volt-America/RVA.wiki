@@ -1,11 +1,11 @@
-# Ubuntu 18.04 Installation
+# Ubuntu 18.04
 The following installation instructions are specific to Linux, Ubuntu 18.04. This is the recommended OS to
 run the RVA website on.
 
+## Download & Install
 In a clean Ubuntu install, run the following commands to get and run all the required services and
 tools:
 
-## Download & Install
 Update & Upgrade Packages.
 ```bash
 sudo apt-get update -y && sudo apt-get upgrade -y
