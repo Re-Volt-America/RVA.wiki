@@ -61,7 +61,7 @@ rvm list
 rvm use 3.2.2
 ```
 
-#### Mounting
+## Mounting
 Install Git.
 ```bash
 sudo apt-get install git -y
